@@ -1,0 +1,14 @@
+/* Actually, importing Sidebar.css is enough if we put main-content styles there, 
+   but let's make MainLayout.css to be clean */
+.main-layout {
+    display: flex;
+    min-height: 100vh;
+    background: var(--bg-dark);
+}
+
+.main-content {
+    flex: 1;
+    padding: 2rem;
+    /* margin-left handled by Sidebar state usually, 
+     but for CSS-only simple version we used fixed margin in Sidebar.css */
+}
